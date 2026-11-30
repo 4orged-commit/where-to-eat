@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-29T02:44:43+00:00",
+ "updated": "2026-11-30T03:03:12+00:00",
  "banks": {
   "Metrobank": {
    "status": "ok",
-   "updated": "2026-11-29T02:44:43+00:00",
-   "count": 30
+   "updated": "2026-11-30T03:03:12+00:00",
+   "count": 27
   },
   "BDO": {
    "status": "manual",
@@ -120,39 +120,6 @@
      "area": "BGC",
      "lat": 14.5506313,
      "lon": 121.0463984
-    }
-   ]
-  },
-  {
-   "id": "metrobank:RvNdNpuQSSaFU0OoLv2Cog",
-   "bank": "Metrobank",
-   "title": "FREE Gift at Auro Cafe",
-   "description": "FREE limited-edition thermal bag for a minimum spend of PHP 3,000.",
-   "cards": [
-    "Cashback Visa",
-    "Femme Signature Visa",
-    "M Free Mastercard",
-    "PSBank Credit Mastercard",
-    "Platinum Mastercard",
-    "Rewards Plus Visa",
-    "Titanium Mastercard",
-    "Toyota Mastercard",
-    "Travel Platinum Visa",
-    "Travel Signature Visa",
-    "World Mastercard"
-   ],
-   "start": "2026-09-01T00:00:00+08:00",
-   "end": "2026-11-30T00:00:00+08:00",
-   "url": "https://www.metrobank.com.ph/promos/free-gift-at-auro-cafe",
-   "image": "https://web-assets.metrobank.com.ph/1787808239-mdd-thumbnail-auro.webp?rect=552,26,592,592&auto=format&fm=png&w=256",
-   "branches": [
-    {
-     "merchant": "AURO Café",
-     "name": "AURO Café BGC",
-     "address": "G/F One Maridien Tower, 27th St., Taguig City",
-     "area": "BGC",
-     "lat": 14.5488304,
-     "lon": 121.0503067
     }
    ]
   },
@@ -733,55 +700,6 @@
    ]
   },
   {
-   "id": "metrobank:aCjp05WYT1upVBfCDzh9uw",
-   "bank": "Metrobank",
-   "title": "20% OFF at Ono Aloha Kitchen",
-   "description": "Avail this deal for a minimum spend of PHP 3,000.",
-   "cards": [
-    "Cashback Visa",
-    "Femme Signature Visa",
-    "M Free Mastercard",
-    "PSBank Credit Mastercard",
-    "Platinum Mastercard",
-    "Rewards Plus Visa",
-    "Titanium Mastercard",
-    "Toyota Mastercard",
-    "Travel Platinum Visa",
-    "Travel Signature Visa",
-    "World Mastercard"
-   ],
-   "start": "2026-09-01T00:00:00+08:00",
-   "end": "2026-11-30T00:00:00+08:00",
-   "url": "https://www.metrobank.com.ph/promos/discounts-at-ono-aloha-kitchen",
-   "image": "https://web-assets.metrobank.com.ph/1787808239-mdd-thumbnail-ono.webp?rect=552,26,592,592&auto=format&fm=png&w=256",
-   "branches": [
-    {
-     "merchant": "Ono Aloha Kitchen",
-     "name": "",
-     "address": "Ono Aloha Kitchen Molito - Molito Lifestyle Center Muntinlupa City",
-     "area": "Alabang",
-     "lat": null,
-     "lon": null
-    },
-    {
-     "merchant": "Ono Aloha Kitchen",
-     "name": "",
-     "address": "Ono Aloha Kitchen Mitsukoshi Mall - Basement 1, Mitsukoshi Mall, BGC, Taguig City",
-     "area": "BGC",
-     "lat": null,
-     "lon": null
-    },
-    {
-     "merchant": "Ono Aloha Kitchen",
-     "name": "",
-     "address": "Ono Aloha Kitchen Food District - LG, One Bonifacio High Street, Taguig City",
-     "area": "BGC",
-     "lat": null,
-     "lon": null
-    }
-   ]
-  },
-  {
    "id": "metrobank:R7cAl_15S0W2TKVS5A0-RA",
    "bank": "Metrobank",
    "title": "10% OFF at Dot Coffee",
@@ -832,39 +750,6 @@
      "merchant": "Dot Coffee",
      "name": "",
      "address": "Uptown Mall - 3F, Uptown Mall 11th Dr, Taguig City",
-     "area": "BGC",
-     "lat": null,
-     "lon": null
-    }
-   ]
-  },
-  {
-   "id": "metrobank:EdfZYXg4TwmyRqEAym9cAQ",
-   "bank": "Metrobank",
-   "title": "FREE Dish at Electric Garden",
-   "description": "FREE Half-Roll Maki Sushi for a minimum spend of PHP 5,000.",
-   "cards": [
-    "Cashback Visa",
-    "Femme Signature Visa",
-    "M Free Mastercard",
-    "PSBank Credit Mastercard",
-    "Platinum Mastercard",
-    "Rewards Plus Visa",
-    "Titanium Mastercard",
-    "Toyota Mastercard",
-    "Travel Platinum Visa",
-    "Travel Signature Visa",
-    "World Mastercard"
-   ],
-   "start": "2026-09-01T00:00:00+08:00",
-   "end": "2026-11-30T00:00:00+08:00",
-   "url": "https://www.metrobank.com.ph/promos/free-dish-at-electric-garden",
-   "image": "https://web-assets.metrobank.com.ph/1787808238-mdd-thumbnail-electric.webp?rect=552,26,592,592&auto=format&fm=png&w=256",
-   "branches": [
-    {
-     "merchant": "Electric Garden",
-     "name": "",
-     "address": "Electric Garden, Unit 3 to 7 Capital House 9th Ave. cor. 34th St. Bonifacio Global City, Taguig",
      "area": "BGC",
      "lat": null,
      "lon": null
