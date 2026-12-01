@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T03:03:12+00:00",
+ "updated": "2026-12-01T10:18:58+00:00",
  "banks": {
   "Metrobank": {
    "status": "ok",
-   "updated": "2026-11-30T03:03:12+00:00",
-   "count": 27
+   "updated": "2026-12-01T10:18:58+00:00",
+   "count": 24
   },
   "BDO": {
    "status": "manual",
@@ -157,39 +157,6 @@
    ]
   },
   {
-   "id": "metrobank:Y2ZTDVaMTf-QHK7yH-C8yA",
-   "bank": "Metrobank",
-   "title": "10% OFF at Chikaan sa Cebu",
-   "description": "Get it for a minimum single-receipt spend of PHP 2,000 with maximum discount of PHP 500.",
-   "cards": [
-    "Cashback Visa",
-    "Femme Signature Visa",
-    "M Free Mastercard",
-    "PSBank Credit Mastercard",
-    "Platinum Mastercard",
-    "Rewards Plus Visa",
-    "Titanium Mastercard",
-    "Toyota Mastercard",
-    "Travel Platinum Visa",
-    "Travel Signature Visa",
-    "World Mastercard"
-   ],
-   "start": "2026-06-01T00:00:00+08:00",
-   "end": "2026-11-30T23:59:59+08:00",
-   "url": "https://www.metrobank.com.ph/promos/ten-percent-off-at-chikaan-sa-cebu",
-   "image": "https://web-assets.metrobank.com.ph/1781573991-thumbnail-card-banner-1144-x-644-px-10.jpg?rect=584,42,560,560&auto=format&fm=png&w=256",
-   "branches": [
-    {
-     "merchant": "Chikaan sa Cebu",
-     "name": "Chikaan sa Cebu IL Corso",
-     "address": "IL Corso Filinvest Lifemalls",
-     "area": "Alabang",
-     "lat": 10.2663621,
-     "lon": 123.8783222
-    }
-   ]
-  },
-  {
    "id": "metrobank:QpS_q32bQQaHoHL6GGpnoQ",
    "bank": "Metrobank",
    "title": "15% OFF at Kevin Ong Patisserie",
@@ -324,8 +291,8 @@
      "name": "Zhen Bao  BGC",
      "address": "3/F One Bonifacio High Street, 28th St. Corner 5th Avenue, BGC, Taguig City",
      "area": "BGC",
-     "lat": 14.5511735,
-     "lon": 121.0469302
+     "lat": 14.5507296,
+     "lon": 121.0503969
     }
    ]
   },
@@ -359,72 +326,6 @@
      "area": "BGC",
      "lat": 14.5564554,
      "lon": 121.0542316
-    }
-   ]
-  },
-  {
-   "id": "metrobank:bL3i82-CReaCMAFPrzp7mA",
-   "bank": "Metrobank",
-   "title": "15% OFF at Te'kila & Tacos",
-   "description": "Enjoy this for a minimum single-receipt spend of PHP 5,000.",
-   "cards": [
-    "Cashback Visa",
-    "Femme Signature Visa",
-    "M Free Mastercard",
-    "PSBank Credit Mastercard",
-    "Platinum Mastercard",
-    "Rewards Plus Visa",
-    "Titanium Mastercard",
-    "Toyota Mastercard",
-    "Travel Platinum Visa",
-    "Travel Signature Visa",
-    "World Mastercard"
-   ],
-   "start": "2026-06-01T00:00:00+08:00",
-   "end": "2026-11-30T23:59:59+08:00",
-   "url": "https://www.metrobank.com.ph/promos/discounts-at-tekila-and-tacos",
-   "image": "https://web-assets.metrobank.com.ph/1780626263-mdd-thumbnail-tekila.jpg?rect=552,26,592,592&auto=format&fm=png&w=256",
-   "branches": [
-    {
-     "merchant": "Te’kila & Tacos",
-     "name": "Te’kila & Tacos BGC Corporate Center",
-     "address": "BGC Corporate Center, Two 30th St. Post Proper Northside, Taguig City, Metro Manila",
-     "area": "BGC",
-     "lat": 14.5513399,
-     "lon": 121.0533074
-    }
-   ]
-  },
-  {
-   "id": "metrobank:ekHtAhVNSom5tBMFT4RssQ",
-   "bank": "Metrobank",
-   "title": "15% OFF at Queens at Bollywood",
-   "description": "Get this for a minimum single-receipt spend of PHP 1,500.",
-   "cards": [
-    "Cashback Visa",
-    "Femme Signature Visa",
-    "M Free Mastercard",
-    "PSBank Credit Mastercard",
-    "Platinum Mastercard",
-    "Rewards Plus Visa",
-    "Titanium Mastercard",
-    "Toyota Mastercard",
-    "Travel Platinum Visa",
-    "Travel Signature Visa",
-    "World Mastercard"
-   ],
-   "start": "2026-06-01T00:00:00+08:00",
-   "end": "2026-11-30T23:59:59+08:00",
-   "url": "https://www.metrobank.com.ph/promos/discounts-at-queens-bollywood",
-   "image": "https://web-assets.metrobank.com.ph/1780886714-mdd-thumbnail-queens.jpg?rect=552,26,592,592&auto=format&fm=png&w=256",
-   "branches": [
-    {
-     "merchant": "Queens at Bollywood",
-     "name": "Queens at Bollywood Serendra",
-     "address": "Ground Floor, Serendra Retail Area, 11th Ave., Bonifacio Global City,\r\nTaguig.",
-     "area": "BGC",
-     "lat": 14.5521946,
-     "lon": 121.0538506
     }
    ]
   },
