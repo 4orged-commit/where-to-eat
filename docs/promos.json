@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T00:58:29+00:00",
+ "updated": "2026-12-20T00:18:21+00:00",
  "banks": {
   "Metrobank": {
    "status": "ok",
-   "updated": "2026-12-19T00:58:29+00:00",
+   "updated": "2026-12-20T00:18:21+00:00",
    "count": 24
   },
   "BDO": {
@@ -151,8 +151,8 @@
      "name": "ChaYi – Venice Grand Canal Mall",
      "address": "2/F Venice Grand Canal Mall, McKinley Hill Dr., Taguig",
      "area": "BGC",
-     "lat": 14.5341112,
-     "lon": 121.0517966
+     "lat": 14.5344036,
+     "lon": 121.0501913
     }
    ]
   },
